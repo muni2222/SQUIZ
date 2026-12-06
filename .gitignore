@@ -131,3 +131,12 @@ tmpclaude-*
 modustudy/ai-training/data_collection/nul
 migration_backup/
 nul
+
+# === Security ===
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+.cert-backup/
+*덤프.sql
